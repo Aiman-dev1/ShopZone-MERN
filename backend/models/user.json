@@ -1,0 +1,199 @@
+[
+  {
+    "name": "iPhone 15",
+    "description": "Apple iPhone 15 with A16 chip.",
+    "price": 249999,
+    "category": "Electronics",
+    "stock": 15,
+    "image": "https://picsum.photos/300?1"
+  },
+  {
+    "name": "Samsung Galaxy S24",
+    "description": "Latest Samsung flagship phone.",
+    "price": 229999,
+    "category": "Electronics",
+    "stock": 10,
+    "image": "https://picsum.photos/300?2"
+  },
+  {
+    "name": "AirPods Pro",
+    "description": "Wireless earbuds with ANC.",
+    "price": 69999,
+    "category": "Electronics",
+    "stock": 20,
+    "image": "https://picsum.photos/300?3"
+  },
+  {
+    "name": "Apple Watch Series 9",
+    "description": "Smart fitness watch.",
+    "price": 119999,
+    "category": "Electronics",
+    "stock": 12,
+    "image": "https://picsum.photos/300?4"
+  },
+
+  {
+    "name": "Men's Denim Jacket",
+    "description": "Premium blue denim jacket.",
+    "price": 4999,
+    "category": "Fashion",
+    "stock": 25,
+    "image": "https://picsum.photos/300?5"
+  },
+  {
+    "name": "Women's Summer Dress",
+    "description": "Floral cotton dress.",
+    "price": 3999,
+    "category": "Fashion",
+    "stock": 18,
+    "image": "https://picsum.photos/300?6"
+  },
+  {
+    "name": "Cotton Hoodie",
+    "description": "Warm casual hoodie.",
+    "price": 3499,
+    "category": "Fashion",
+    "stock": 22,
+    "image": "https://picsum.photos/300?7"
+  },
+  {
+    "name": "Classic T-Shirt",
+    "description": "Soft cotton t-shirt.",
+    "price": 1499,
+    "category": "Fashion",
+    "stock": 40,
+    "image": "https://picsum.photos/300?8"
+  },
+
+  {
+    "name": "Nike Air Max",
+    "description": "Comfortable running shoes.",
+    "price": 14999,
+    "category": "Shoes",
+    "stock": 16,
+    "image": "https://picsum.photos/300?9"
+  },
+  {
+    "name": "Adidas Ultraboost",
+    "description": "High-performance sneakers.",
+    "price": 16999,
+    "category": "Shoes",
+    "stock": 14,
+    "image": "https://picsum.photos/300?10"
+  },
+  {
+    "name": "Puma Sneakers",
+    "description": "Stylish everyday shoes.",
+    "price": 9999,
+    "category": "Shoes",
+    "stock": 20,
+    "image": "https://picsum.photos/300?11"
+  },
+  {
+    "name": "Leather Boots",
+    "description": "Premium leather boots.",
+    "price": 18999,
+    "category": "Shoes",
+    "stock": 8,
+    "image": "https://picsum.photos/300?12"
+  },
+
+  {
+    "name": "Face Wash",
+    "description": "Deep cleansing face wash.",
+    "price": 899,
+    "category": "Beauty",
+    "stock": 35,
+    "image": "https://picsum.photos/300?13"
+  },
+  {
+    "name": "Vitamin C Serum",
+    "description": "Brightening skin serum.",
+    "price": 1999,
+    "category": "Beauty",
+    "stock": 18,
+    "image": "https://picsum.photos/300?14"
+  },
+  {
+    "name": "Lipstick",
+    "description": "Long-lasting matte lipstick.",
+    "price": 999,
+    "category": "Beauty",
+    "stock": 40,
+    "image": "https://picsum.photos/300?15"
+  },
+  {
+    "name": "Perfume",
+    "description": "Luxury fragrance.",
+    "price": 4999,
+    "category": "Beauty",
+    "stock": 12,
+    "image": "https://picsum.photos/300?16"
+  },
+
+  {
+    "name": "Office Chair",
+    "description": "Ergonomic office chair.",
+    "price": 18999,
+    "category": "Furniture",
+    "stock": 6,
+    "image": "https://picsum.photos/300?17"
+  },
+  {
+    "name": "Wooden Study Table",
+    "description": "Modern wooden desk.",
+    "price": 25999,
+    "category": "Furniture",
+    "stock": 5,
+    "image": "https://picsum.photos/300?18"
+  },
+  {
+    "name": "Bookshelf",
+    "description": "5-tier wooden bookshelf.",
+    "price": 14999,
+    "category": "Furniture",
+    "stock": 9,
+    "image": "https://picsum.photos/300?19"
+  },
+  {
+    "name": "Sofa Set",
+    "description": "Comfortable 3-seater sofa.",
+    "price": 79999,
+    "category": "Furniture",
+    "stock": 3,
+    "image": "https://picsum.photos/300?20"
+  },
+
+  {
+    "name": "Coffee Mug",
+    "description": "Ceramic coffee mug.",
+    "price": 599,
+    "category": "Home",
+    "stock": 50,
+    "image": "https://picsum.photos/300?21"
+  },
+  {
+    "name": "LED Table Lamp",
+    "description": "Rechargeable study lamp.",
+    "price": 2499,
+    "category": "Home",
+    "stock": 18,
+    "image": "https://picsum.photos/300?22"
+  },
+  {
+    "name": "Wall Clock",
+    "description": "Modern wall clock.",
+    "price": 1499,
+    "category": "Home",
+    "stock": 20,
+    "image": "https://picsum.photos/300?23"
+  },
+  {
+    "name": "Water Bottle",
+    "description": "1L stainless steel bottle.",
+    "price": 899,
+    "category": "Home",
+    "stock": 45,
+    "image": "https://picsum.photos/300?24"
+  }
+]
